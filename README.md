@@ -1,0 +1,1 @@
+# playwright-django-admin
